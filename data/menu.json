@@ -1,0 +1,60 @@
+
+{
+  "restaurant_name": "Crystal Restaurant",
+  "categories": {
+    "Fast Food": [
+      {
+        "name": "Zinger Burger",
+        "price": 550
+      },
+      {
+        "name": "Chicken Burger",
+        "price": 400
+      },
+      {
+        "name": "Pizza",
+        "price": 1200
+      },
+      {
+        "name": "French Fries",
+        "price": 250
+      },
+      {
+        "name": "Club Sandwich",
+        "price": 450
+      }
+    ],
+    "Chinese": [
+      {
+        "name": "Chicken Chow Mein",
+        "price": 650
+      },
+      {
+        "name": "Chicken Manchurian",
+        "price": 750
+      },
+      {
+        "name": "Chicken Fried Rice",
+        "price": 600
+      }
+    ],
+    "Desi Food": [
+      {
+        "name": "Chicken Biryani",
+        "price": 350
+      },
+      {
+        "name": "Chicken Karahi",
+        "price": 1400
+      },
+      {
+        "name": "Beef Nihari",
+        "price": 500
+      },
+      {
+        "name": "Chicken Pulao",
+        "price": 300
+      }
+    ]
+  }
+}
